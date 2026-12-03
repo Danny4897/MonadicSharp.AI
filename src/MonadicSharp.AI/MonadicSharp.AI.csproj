@@ -1,13 +1,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFrameworks>net8.0;net10.0;net11.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <RootNamespace>MonadicSharp.AI</RootNamespace>
 
     <PackageId>MonadicSharp.AI</PackageId>
-    <PackageVersion>1.1.0</PackageVersion>
+    <PackageVersion>1.2.0</PackageVersion>
     <Authors>Danny4897</Authors>
     <Description>AI-specific extensions for MonadicSharp: typed error handling for LLM APIs, exponential backoff retry, agent execution tracing, structured output validation, and streaming completion support. The functional reliability layer for enterprise .NET AI systems.</Description>
     <PackageTags>ai;llm;agents;semantic-kernel;railway-oriented-programming;result;functional;error-handling;retry;streaming;monadic</PackageTags>
@@ -31,9 +31,10 @@ v1.0.0: Initial release — AiError, RetryResult with exponential backoff, Agent
 
   <ItemGroup>
     <!-- MonadicSharp core — Railway-Oriented Programming base types -->
-    <PackageReference Include="MonadicSharp" Version="1.4.0" />
+    <PackageReference Include="MonadicSharp" Version="1.6.0" />
     <!-- Provider-agnostic LLM abstractions (IChatClient, IEmbeddingGenerator) -->
-    <PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="9.5.0" />
+    <PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="9.5.0" Condition="'$(TargetFramework)' != 'net11.0'" />
+    <PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="11.0.1" Condition="'$(TargetFramework)' == 'net11.0'" />
   </ItemGroup>
 
 </Project>
