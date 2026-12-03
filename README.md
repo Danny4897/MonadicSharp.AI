@@ -3,18 +3,25 @@
 [![NuGet Version](https://img.shields.io/nuget/v/MonadicSharp.AI.svg)](https://www.nuget.org/packages/MonadicSharp.AI/)
 [![NuGet Downloads](https://img.shields.io/nuget/dt/MonadicSharp.AI.svg)](https://www.nuget.org/packages/MonadicSharp.AI/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![.NET](https://img.shields.io/badge/.NET-8.0-purple.svg)](https://dotnet.microsoft.com/)
+[![.NET](https://img.shields.io/badge/.NET-8%20%7C%2010%20%7C%2011-purple.svg)](https://dotnet.microsoft.com/)
 
 AI-specific extensions for [MonadicSharp](https://www.nuget.org/packages/MonadicSharp/). Typed error handling, exponential backoff retry, execution tracing, structured output validation, and streaming — all composable with `Result<T>`.
 
 Topics:
-csharp dotnet llm anthropic claude ai-integration error-handling retry nuget dotnet8
+csharp dotnet llm anthropic claude ai-integration error-handling retry nuget dotnet8 dotnet10 dotnet11
 
 ```bash
 dotnet add package MonadicSharp.AI
 ```
 
 ---
+
+## What's new in v1.2.0
+
+- Adds .NET 10 and .NET 11 targets while retaining .NET 8.
+- Moves to MonadicSharp 1.6.0 and uses `Microsoft.Extensions.AI.Abstractions` 11.0.1 for .NET 11; .NET 8 and 10 continue to use 9.5.0.
+
+[GitHub release](https://github.com/Danny4897/MonadicSharp.AI/releases/tag/v1.2.0) · [NuGet](https://www.nuget.org/packages/MonadicSharp.AI/1.2.0)
 
 ## The problem
 
@@ -295,8 +302,8 @@ The [failure compounding problem](https://arxiv.org/abs/2307.13528) in multi-ste
 
 ## Requirements
 
-- [MonadicSharp](https://www.nuget.org/packages/MonadicSharp/) ≥ 1.4.0
-- .NET 8.0+
+- [MonadicSharp](https://www.nuget.org/packages/MonadicSharp/) ≥ 1.6.0
+- Package targets: .NET 8, .NET 10 and .NET 11.
 - C# 12+
 
 ## License
