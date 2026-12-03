@@ -51,3 +51,14 @@ features:
     title: Composable
     details: Every type integrates seamlessly with MonadicSharp pipelines via Bind, Map, and Match. Mix AI operations with your domain logic — no impedance mismatch.
 ---
+
+<div class="vp-doc" style="max-width: 1152px; margin: 0 auto; padding: 0 clamp(24px, 5vw, 64px) 48px;">
+
+## What's new in v1.2.0
+
+- Adds .NET 10 and .NET 11 targets while retaining .NET 8.
+- Moves to MonadicSharp 1.6.0 and uses `Microsoft.Extensions.AI.Abstractions` 11.0.1 for .NET 11; .NET 8 and 10 continue to use 9.5.0.
+
+[GitHub release](https://github.com/Danny4897/MonadicSharp.AI/releases/tag/v1.2.0) · [NuGet](https://www.nuget.org/packages/MonadicSharp.AI/1.2.0) · [MonadicSharp Core](https://danny4897.github.io/MonadicSharp/)
+
+</div>
